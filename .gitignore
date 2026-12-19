@@ -1,1 +1,7 @@
-.env
+inventory-forecast/.env
+.claude/
+backlog.md
+CLAUDE.md
+defense-questions.md
+read.md
+glossary.md
